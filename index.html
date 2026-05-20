@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hộ Chiếu Đóng Góp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📘 Hộ Chiếu Đóng Góp</h1>
+    <p>Quản lý đóng góp thành viên bằng dấu xác nhận kỹ thuật số</p>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>➕ Thêm thành viên</h2>
+      <div class="form-group">
+        <input type="text" id="memberName" placeholder="Nhập tên thành viên">
+        <button onclick="addMember()">Thêm</button>
+      </div>
+    </section>
+
+    <section class="member-list">
+      <h2>👥 Danh sách thành viên</h2>
+      <div id="membersContainer"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
